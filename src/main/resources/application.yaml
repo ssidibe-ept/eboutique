@@ -1,10 +1,10 @@
 spring:
-  application:
-    name: eboutique
   datasource:
-    username: root
-    password: passer123
     url: jdbc:mysql://localhost:3306/e_boutique
+    username: eboutique_user
+    password: password123
+
   jpa:
     hibernate:
-      ddl-auto: create
+      ddl-auto: update
+    show-sql: true

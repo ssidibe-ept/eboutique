@@ -1,6 +1,4 @@
 spring:
-  application:
-    name: eboutique
   datasource:
     username: root
     password: passer123
@@ -8,3 +6,4 @@ spring:
   jpa:
     hibernate:
       ddl-auto: create
+    show-sql: true
